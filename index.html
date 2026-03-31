@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Of Beaches</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+<!-- ✅ HEADER -->
+<header class="header">
+    <img src="images/i.images/BEauty Of Beaches_04.png" class="logo">
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="blog.html">Blogs</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <!-- ✅ MENU ICON -->
+    <div class="menu-toggle">
+        <i class="fa fa-bars"></i>
+    </div>
+</header>
+
+
+<!-- ✅ MAIN CONTENT -->
+<section class="container">
+
+    <div class="card">
+        <video src="images/i.images/video (1).mp4" autoplay muted loop></video>
+        <div class="content">
+            <h2>North Beaches</h2>
+            <a href="blog.html">Explore</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <video src="images/i.images/pexels-harvey-veyhar-7247288.mp4" autoplay muted loop></video>
+        <div class="content">
+            <h2>East Beaches</h2>
+            <a href="blog.html">Explore</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <video src="images/i.images/index2.mp4" autoplay muted loop></video>
+        <div class="content">
+            <h2>South Beaches</h2>
+            <a href="blog.html">Explore</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <video src="images/i.images/index3.mp4" autoplay muted loop></video>
+        <div class="content">
+            <h2>West Beaches</h2>
+            <a href="blog.html">Explore</a>
+        </div>
+    </div>
+
+</section>
+
+<!-- ✅ SOCIAL -->
+<div class="social">
+    <a href="#"><i class="fa fa-facebook"></i></a>
+    <a href="#"><i class="fa fa-twitter"></i></a>
+    <a href="#"><i class="fa fa-instagram"></i></a>
+</div>
+
+<!-- ✅ SCRIPT (ONLY ONCE, BEFORE BODY CLOSE) -->
+<script>
+    const toggle = document.querySelector('.menu-toggle');
+    const menu = document.querySelector('.side-menu');
+
+    toggle.addEventListener('click', () => {
+        menu.classList.toggle('active');
+    });
+
+    // close menu when clicking link
+    document.querySelectorAll('.side-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+            menu.classList.remove('active');
+        });
+    });
+</script>
+
+</body>
+</html>
